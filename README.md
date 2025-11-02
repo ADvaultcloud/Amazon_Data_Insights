@@ -38,7 +38,4 @@ The notebook performs a complete data analysis workflow on the Amazon dataset:
 
 ---
 
-## 🚀 How to Run
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/<your-username>/amazon-data-insights.git
+
